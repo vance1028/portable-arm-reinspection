@@ -70,5 +70,33 @@
       "allowedPartial": true
     }
   },
-  "fixtureTravel": "0–180 位由现场回转标记确认"
+  "fixtureTravel": "0–180 位由现场回转标记确认",
+  "fixtureKinematics": {
+    "seatA": {
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rotationIndexToleranceDeg": 0.15
+    },
+    "seatB": {
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "rotationIndexToleranceDeg": 0.18
+    }
+  }
 }
