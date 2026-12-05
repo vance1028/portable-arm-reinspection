@@ -1,0 +1,47 @@
+{
+  "benches": [
+    {
+      "id": "F1",
+      "benchMode": "fixed",
+      "reference": "R1"
+    },
+    {
+      "id": "M3",
+      "benchMode": "mobile",
+      "reference": "R2"
+    },
+    {
+      "id": "T2",
+      "benchMode": "temporary",
+      "reference": "R3"
+    }
+  ],
+  "requiredBands": {
+    "open": [
+      "ok"
+    ],
+    "inline": [
+      "ok",
+      "warning"
+    ]
+  },
+  "allowedGapMs": 8500,
+  "bags": [
+    {
+      "id": "ES-6",
+      "maxUnits": 1
+    },
+    {
+      "id": "ES-7",
+      "maxUnits": 1
+    }
+  ],
+  "commitments": [
+    {
+      "bench": "T2",
+      "startMs": 21000,
+      "endMs": 36000,
+      "order": "swap-8"
+    }
+  ]
+}
