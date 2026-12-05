@@ -53,5 +53,21 @@
   "pending": {
     "a": "d11-bore",
     "b": "d12-ring"
-  }
+  },
+  "certificateWindows": {
+    "a-ring": {
+      "mustBy": 3800,
+      "allowedPartial": true
+    },
+    "a-bore": {
+      "mustBy": 5100,
+      "allowedPartial": false
+    },
+    "b-ring": {
+      "firstUsableMark": 2700,
+      "mustBy": 5750,
+      "allowedPartial": true
+    }
+  },
+  "fixtureTravel": "0–180 位由现场回转标记确认"
 }
