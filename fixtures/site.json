@@ -43,5 +43,22 @@
       "endMs": 36000,
       "order": "swap-8"
     }
-  ]
+  ],
+  "operationTimesMs": {
+    "shieldAndScan": 2300,
+    "finishExposedStep": 5750,
+    "transferBetweenBenches": 1750,
+    "requalifyAfterArrival": 950
+  },
+  "paths": [
+    {
+      "from": "T2",
+      "to": "M3",
+      "referenceIndependent": true,
+      "protection": "sealed-bag"
+    }
+  ],
+  "releaseToleranceMs": {
+    "swap-8": 1500
+  }
 }

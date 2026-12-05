@@ -7,3 +7,5 @@
 {"kind": "transfer", "body": {"bag": "ES-6", "from": "T2", "to": "M3", "scan": "destination", "localMs": 19700}}
 {"kind": "reference", "body": {"source": "REF13", "bench": "M3", "ref": "R2", "continuity": true, "observedAt": 19900}}
 {"kind": "wrist", "body": {"monitor": "M01", "personBadge": "synthetic-a", "bench": "F1", "band": "warning", "boot": 6, "localMs": 700}}
+{"kind": "reference", "body": {"source": "REF13", "bench": "M3", "ref": "R2", "continuity": true, "observedAt": 17600}}
+{"kind": "mat", "body": {"rack": "truck3", "bench": "M3", "serial": "MAT-X5", "band": "ok"}}

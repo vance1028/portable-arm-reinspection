@@ -37,4 +37,4 @@ test('终端在本机连接后发送完整 JSON 行并能收到回复', async ()
 });
 
 const configFacts = [["benches.2.benchMode", "temporary"], ["bags.0.maxUnits", 1], ["commitments.0.startMs", 21000]];
-const signalFacts = [[0, "wrist"], [8, "wrist"]];
+const signalFacts = [[0, "wrist"], [10, "mat"]];
