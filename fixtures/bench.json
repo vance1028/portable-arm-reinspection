@@ -1,0 +1,201 @@
+{
+  "devices": [
+    {
+      "id": "arm-old",
+      "wire": "line",
+      "boot": 5,
+      "history": 6,
+      "commandHistory": 1,
+      "commands": [
+        "touch",
+        "inspect"
+      ]
+    },
+    {
+      "id": "arm-new",
+      "wire": "length",
+      "boot": 7,
+      "history": 12,
+      "commandHistory": 3,
+      "commands": [
+        "touch",
+        "inspect"
+      ]
+    },
+    {
+      "id": "fixture",
+      "wire": "line",
+      "boot": 3,
+      "history": 8,
+      "commandHistory": 2,
+      "commands": [
+        "clamp",
+        "rotate",
+        "release"
+      ]
+    },
+    {
+      "id": "optics",
+      "wire": "length",
+      "boot": 8,
+      "history": 12,
+      "commandHistory": 1,
+      "commands": [
+        "scan"
+      ]
+    },
+    {
+      "id": "handover",
+      "wire": "line",
+      "boot": 6,
+      "history": 12,
+      "commandHistory": 2,
+      "commands": [
+        "lend",
+        "return"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "device": "fixture",
+      "at": 100,
+      "kind": "pose",
+      "body": {
+        "bay": "A",
+        "part": "d11",
+        "seat": "seatA",
+        "angle": 0,
+        "references": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "device": "fixture",
+      "at": 190,
+      "kind": "pose",
+      "body": {
+        "bay": "B",
+        "part": "d12",
+        "seat": "seatB",
+        "angle": 180,
+        "references": [
+          "p",
+          "q"
+        ]
+      }
+    },
+    {
+      "device": "arm-old",
+      "at": 280,
+      "kind": "touch",
+      "body": {
+        "bay": "A",
+        "probe": "pin-old",
+        "boot": 5,
+        "part": "d11",
+        "xyz": [
+          2.01,
+          2.1,
+          10.2
+        ],
+        "errorMm": 0.08
+      }
+    },
+    {
+      "device": "optics",
+      "at": 370,
+      "kind": "mark",
+      "body": {
+        "bay": "B",
+        "part": "d12",
+        "world": [
+          11.2,
+          -0.2,
+          5.52
+        ],
+        "id": "p",
+        "status": "seen"
+      }
+    },
+    {
+      "device": "arm-old",
+      "at": 460,
+      "kind": "touch",
+      "body": {
+        "bay": "B",
+        "probe": "pin-new",
+        "boot": 7,
+        "part": "d12",
+        "xyz": [
+          2.01,
+          1.98,
+          10.2
+        ],
+        "errorMm": 0.032
+      }
+    },
+    {
+      "device": "handover",
+      "at": 550,
+      "kind": "custody",
+      "body": {
+        "master": "S1",
+        "location": "A",
+        "availableSince": 1900,
+        "fromBay": "storage"
+      }
+    },
+    {
+      "device": "optics",
+      "at": 640,
+      "kind": "mark",
+      "body": {
+        "bay": "B",
+        "part": "d12",
+        "world": [
+          -11.21,
+          0.2,
+          5.52
+        ],
+        "id": "q",
+        "status": "pending"
+      }
+    },
+    {
+      "device": "arm-new",
+      "at": 1000,
+      "kind": "touch",
+      "body": {
+        "bay": "B",
+        "probe": "pin-new",
+        "boot": 7,
+        "part": "d12",
+        "xyz": [
+          -2.02,
+          2.09,
+          10.3
+        ],
+        "errorMm": 0.031
+      }
+    },
+    {
+      "device": "optics",
+      "at": 1150,
+      "kind": "mark",
+      "body": {
+        "bay": "A",
+        "part": "d11",
+        "world": [
+          -2.1,
+          -2.1,
+          2.1
+        ],
+        "id": "b",
+        "status": "seen"
+      }
+    }
+  ]
+}

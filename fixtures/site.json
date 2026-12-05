@@ -1,64 +1,43 @@
 {
-  "benches": [
-    {
-      "id": "F1",
-      "benchMode": "fixed",
-      "reference": "R1"
+  "station": {
+    "A": {
+      "arm": "arm-old",
+      "seat": "seatA",
+      "window": [
+        500,
+        5000
+      ]
     },
-    {
-      "id": "M3",
-      "benchMode": "mobile",
-      "reference": "R2"
-    },
-    {
-      "id": "T2",
-      "benchMode": "temporary",
-      "reference": "R3"
+    "B": {
+      "arm": "arm-new",
+      "seat": "seatB",
+      "window": [
+        1600,
+        6800
+      ]
     }
-  ],
-  "requiredBands": {
-    "open": [
-      "ok"
-    ],
-    "inline": [
-      "ok",
-      "warning"
-    ]
   },
-  "allowedGapMs": 8500,
-  "bags": [
+  "master": {
+    "id": "S1",
+    "moveMs": 700,
+    "onlyOne": true
+  },
+  "classes": {
+    "ring": {
+      "uncertaintyMm": 0.1
+    },
+    "bore": {
+      "uncertaintyMm": 0.04
+    }
+  },
+  "parts": [
     {
-      "id": "ES-6",
-      "maxUnits": 1
+      "part": "d11",
+      "reference": 0
     },
     {
-      "id": "ES-7",
-      "maxUnits": 1
+      "part": "d12",
+      "reference": 180
     }
-  ],
-  "commitments": [
-    {
-      "bench": "T2",
-      "startMs": 21000,
-      "endMs": 36000,
-      "order": "swap-8"
-    }
-  ],
-  "operationTimesMs": {
-    "shieldAndScan": 2300,
-    "finishExposedStep": 5750,
-    "transferBetweenBenches": 1750,
-    "requalifyAfterArrival": 950
-  },
-  "paths": [
-    {
-      "from": "T2",
-      "to": "M3",
-      "referenceIndependent": true,
-      "protection": "sealed-bag"
-    }
-  ],
-  "releaseToleranceMs": {
-    "swap-8": 1500
-  }
+  ]
 }

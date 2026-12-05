@@ -1,7 +1,5 @@
-# 防静电工位的接地证据与返工作业续行
+# 移动计量臂的多工位定位与实体复验
 
-本地工作资料供接地仪与工位身份接入联调使用。`fixtures/site.json` 保存合成现场参数，`fixtures/events.ndjson` 保存设备来件。字段和终端通讯见 [设备来件](docs/device-contract.md)。
+两站计量臂和标记定位分别接入。回转角和局部测点都是合成材料。
 
-使用 Node.js 22.14.0。项目使用 Node.js 内置库，无第三方依赖。`npm test` 检查现场参数、样例文件和终端连接。`npm run signals` 输出样例来件，便于检查终端发送内容。
-
-启动待联调的 TCP 接收端后，将环境变量 `DEVICE_PORT` 设置为其本机监听端口，终端工具会发来样例并显示接收端回复。可用 `EVENT_FILE` 指定新的 JSON 行文件。样例中设备和作业标识均为合成标识。
+使用 Node.js 22.14.0，无第三方依赖。使用 `npm test` 核对终端和台架，`npm run bench` 启动现场设备。它会在第一行打印本机控制端口与各设备地址。以 Ctrl+C 停止。设备协议见 [台架通讯](docs/bench.md)，业务来件示例见 [设备来件](docs/device-contract.md)。
