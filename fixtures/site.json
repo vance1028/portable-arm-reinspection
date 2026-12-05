@@ -60,7 +60,8 @@
       "allowedPartial": true
     },
     "a-bore": {
-      "mustBy": 5100,
+      "preferredBy": 5100,
+      "followupBy": 7800,
       "allowedPartial": false
     },
     "b-ring": {
