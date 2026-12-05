@@ -121,7 +121,7 @@
       }
     },
     {
-      "device": "arm-old",
+      "device": "arm-new",
       "at": 460,
       "kind": "touch",
       "body": {
@@ -195,6 +195,50 @@
         ],
         "id": "b",
         "status": "seen"
+      }
+    },
+    {
+      "device": "handover",
+      "at": 1210,
+      "kind": "custody",
+      "body": {
+        "master": "S1",
+        "location": "A",
+        "availableSince": 2150,
+        "fromBay": "storage"
+      }
+    },
+    {
+      "device": "fixture",
+      "at": 1290,
+      "kind": "pose",
+      "body": {
+        "bay": "A",
+        "part": "d11",
+        "seat": "seatA",
+        "angle": 0,
+        "references": [
+          "a",
+          "b"
+        ],
+        "clamped": true
+      }
+    },
+    {
+      "device": "optics",
+      "at": 1390,
+      "kind": "mark",
+      "body": {
+        "bay": "B",
+        "part": "d12",
+        "world": [
+          -11.21,
+          0.2,
+          5.52
+        ],
+        "id": "q",
+        "status": "seen",
+        "calibration": "master-required"
       }
     }
   ]

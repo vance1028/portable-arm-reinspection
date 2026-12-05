@@ -39,5 +39,19 @@
       "part": "d12",
       "reference": 180
     }
-  ]
+  ],
+  "benchSlots": {
+    "atMs": 2150,
+    "keepAThrough": 5030,
+    "moveToBMs": 700,
+    "measureBMs": 2050,
+    "measureAMs": 2330,
+    "bMeasureClosesMs": 5750,
+    "remountAMs": 1360
+  },
+  "referenceToleranceMm": 0.06,
+  "pending": {
+    "a": "d11-bore",
+    "b": "d12-ring"
+  }
 }
